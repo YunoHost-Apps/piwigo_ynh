@@ -58,8 +58,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://piwigo.org/download/dlcounter.php?code=17.0.0beta1"
-    sha256 = "0e79bf81bd1e4169176e6eac83f471aad8f73458f250091d8089bd48d368ff21"
+    url = "https://piwigo.org/download/dlcounter.php?code=17.0.0"
+    sha256 = "824d71db3f4c3821a81c3e21ece7e695aed8270a6f91ad0d03de64e9bf8abaee"
     autoupdate.strategy = "latest_webpage_link"
     autoupdate.upstream = "https://github.com/Piwigo/Piwigo/releases"
     autoupdate.version_regex = "https://piwigo.org/download/dlcounter.php\\?code=(\\d+\\.\\d+\\.\\d+)"
@@ -92,12 +92,12 @@ ram.runtime = "50M"
     packages = [
         "mariadb-server",
         "imagemagick",
-        "php8.3-gd",
-        "php8.3-imagick",
-        "php8.3-xml",
-        "php8.3-mbstring",
-        "php8.3-mysqli",
-        "php8.3-ldap",
+        "php8.5-gd",
+        "php8.5-imagick",
+        "php8.5-xml",
+        "php8.5-mbstring",
+        "php8.5-mysqli",
+        "php8.5-ldap",
     ]
 
     [resources.database]
