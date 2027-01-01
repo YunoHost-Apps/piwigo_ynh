@@ -7,7 +7,7 @@ name = "Piwigo"
 description.en = "Host, organize and share your photos"
 description.fr = "Héberger, organiser et partager vos photos"
 
-version = "16.5.0~ynh1"
+version = "17.0.0~ynh1"
 
 maintainers = ["fflorent", "JimboJoe"]
 
@@ -58,8 +58,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://piwigo.org/download/dlcounter.php?code=16.5.0"
-    sha256 = "09bffe6274c19fdfe007ce52af9a09e9f453ac86ee965a9bb58df4ed86a1e1fa"
+    url = "https://piwigo.org/download/dlcounter.php?code=17.0.0beta1"
+    sha256 = "0e79bf81bd1e4169176e6eac83f471aad8f73458f250091d8089bd48d368ff21"
     autoupdate.strategy = "latest_webpage_link"
     autoupdate.upstream = "https://github.com/Piwigo/Piwigo/releases"
     autoupdate.version_regex = "https://piwigo.org/download/dlcounter.php\\?code=(\\d+\\.\\d+\\.\\d+)"
